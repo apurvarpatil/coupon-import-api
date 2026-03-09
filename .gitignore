@@ -1,0 +1,26 @@
+mebin/
+.idea/
+.DS_Store
+go.sum
+*.swp
+*.swo
+
+# Build artifacts
+bin/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+*.iml
+.vscode/
+*.code-workspace
+
+# OS
+Thumbs.db
+*.log
+
+# Go
+vendor/
